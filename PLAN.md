@@ -20,14 +20,15 @@ One landing page that shows my AI projects. The look is in [DESIGN.md](DESIGN.md
 - The team chat assistant is real and has its own page at `/team-chat-assistant`. The
   other projects are made-up data.
 - Visitors ask about the assistant with an email link. No form sends anything.
-- No database, sign in, payments, forms or Cloudflare setup.
+- Hosted on Cloudflare Workers static assets at `workshop.mailuan.app`.
+- No database, sign in, payments or forms.
 
 **Done when:** it looks right at 390px and 1280px, you approve it, and lint, typecheck
 and build pass.
 
 ## Later
 
-A page for each further project, buying, sign in, admin and hosting. Planned when you ask.
+A page for each further project, buying, sign in and admin. Planned when you ask.
 
 ## Still open
 

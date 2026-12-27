@@ -5,20 +5,20 @@ not add a diary.
 
 ## Now (2026-12-28)
 
-| Issue | Branch | State |
-| --- | --- | --- |
-| #2 Cloudflare deploy | `feat/issue-2-cloudflare-deploy` (from master) | PR #12, open |
-| #9 Assistant page | `feat/issue-9-assistant-page` (from master) | PR #13, open |
-| #4 Ask button | `feat/issue-4-ask-button` (from #9) | PR #14, open (base: #9 branch) |
-| #7 SEO | none | Not started. Needs #9 merged; final checks need the live site |
-| #10 Screenshots or video | none | Not started |
-
-## Next
-
-- Merge #13, change the base of #14 to master, merge #14.
-- `PLAN.md` will conflict between #12 and #13/#14.
+| Issue | State |
+| --- | --- |
+| #2 Cloudflare deploy | Merged (PR #12). Open until the owner steps are done |
+| #9 Assistant page | Merged (PR #13) |
+| #4 Ask button | Merged (PR #14). Open until the test email is sent |
+| #7 SEO | Not started. Final checks need the live site |
+| #10 Screenshots or video | Not started |
 
 ## Owner to do
 
-- #2: the Cloudflare dashboard steps (README on that branch).
+- #2: the Cloudflare dashboard steps in README.
 - #4: send one test email from the button, and keep a private count of messages.
+
+## Notes
+
+- #7: `wrangler dev` answers `/team-chat-assistant` with a 307 to the slash form. Pick one
+  address form there.

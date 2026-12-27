@@ -5,12 +5,13 @@ Selling them comes later. Scope: PLAN.md.
 # Stack
 - Static site: Nuxt, Vue 3 (script setup), TypeScript strict, Tailwind 4
 - pnpm, Node 24
+- Hosting: Cloudflare Workers static assets (wrangler.jsonc), no Worker script
 
-No database, sign in, payments, server code or Cloudflare setup. Do not add them
-until the owner asks.
+No database, sign in, payments or server code. Do not add them until the owner asks.
 
 # Commands
 pnpm install, then pnpm dev | lint | typecheck | build (static files in .output/public).
+pnpm deploy publishes the live site: run it only when the owner asks.
 
 # Rules
 1. Read DESIGN.md before any UI work. Use its tokens. Components never contain a hex value.
