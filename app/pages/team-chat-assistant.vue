@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { assistant, brand } from '../data/content'
+import { assistant, brand, contact } from '../data/content'
 
 useSeoMeta({ title: `${assistant.seoTitle}: ${brand.name}`, description: assistant.description })
 </script>
@@ -11,6 +11,7 @@ useSeoMeta({ title: `${assistant.seoTitle}: ${brand.name}`, description: assista
         <p class="label">{{ assistant.label }}</p>
         <h1 class="mt-4 text-[40px] leading-[1.1] md:text-[68px]">{{ assistant.title }}</h1>
         <p class="mt-6 max-w-xl text-lg leading-relaxed text-ink-muted">{{ assistant.intro }}</p>
+        <AskButton class="mt-8" />
       </div>
     </section>
 
@@ -40,6 +41,12 @@ useSeoMeta({ title: `${assistant.seoTitle}: ${brand.name}`, description: assista
             <a :href="link.href" class="text-brand underline">{{ link.label }}</a>
           </li>
         </ul>
+      </section>
+
+      <section class="rounded-panel bg-tint p-7">
+        <AskButton />
+        <p class="mt-4">{{ contact.next }}</p>
+        <p class="mt-2">{{ contact.orWrite }} <span class="font-bold break-all select-all">{{ contact.address }}</span></p>
       </section>
     </div>
   </div>

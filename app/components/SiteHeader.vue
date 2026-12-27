@@ -27,6 +27,7 @@ function closeOnEscape() {
         <a v-for="item in nav" :key="item.href" :href="item.href" class="text-[15px] font-bold hover:text-brand">
           {{ item.label }}
         </a>
+        <AskButton outline />
       </nav>
 
       <button
@@ -51,6 +52,9 @@ function closeOnEscape() {
       >
         {{ item.label }}
       </a>
+      <div class="container-page py-3">
+        <AskButton outline />
+      </div>
     </nav>
   </header>
 </template>

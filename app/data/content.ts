@@ -109,3 +109,15 @@ export const assistant = {
     ],
   },
 }
+
+const address = 'ai.mailuan@gmail.com'
+const subject = 'Question about the team chat assistant'
+const body = ['Team size:', 'What we want to use it for:', 'Do we have a Cloudflare account:'].join('\r\n\r\n')
+
+export const contact = {
+  label: 'Ask about this project',
+  href: `mailto:${address}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`,
+  address,
+  next: 'Your message goes to my inbox, and I reply by email.',
+  orWrite: 'Or write to',
+}
