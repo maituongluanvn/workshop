@@ -18,14 +18,15 @@ One landing page that shows my AI projects. The look is in [DESIGN.md](DESIGN.md
 
 - Static site: Nuxt (Vue), Tailwind.
 - Projects are made-up data in one file.
-- No database, sign in, payments, forms or Cloudflare setup.
+- Hosted on Cloudflare Workers static assets at `workshop.mailuan.app`.
+- No database, sign in, payments or forms.
 
 **Done when:** it looks right at 390px and 1280px, you approve it, and lint, typecheck
 and build pass.
 
 ## Later
 
-A page per project, buying, sign in, admin and hosting. Planned when you ask.
+A page per project, buying, sign in and admin. Planned when you ask.
 
 ## Still open
 
