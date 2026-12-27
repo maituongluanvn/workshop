@@ -1,0 +1,28 @@
+# Project
+A landing page that shows the owner's AI projects. The shown name, "AI Shelf", is a placeholder.
+Selling them comes later. Scope: PLAN.md.
+
+# Stack
+- Static site: Nuxt, Vue 3 (script setup), TypeScript strict, Tailwind 4
+- pnpm, Node 24
+
+No database, sign in, payments, server code or Cloudflare setup. Do not add them
+until the owner asks.
+
+# Commands
+pnpm install, then pnpm dev | lint | typecheck | build (static files in .output/public).
+
+# Rules
+1. Read DESIGN.md before any UI work. Use its tokens. Components never contain a hex value.
+2. Take the reference site's layout and style only. Never its name, logo, text,
+   images, quotes, badges or font files.
+3. This repository is public: never commit secrets, saved third-party pages or
+   files that are for sale.
+4. Projects are made-up data in app/data/projects.ts. Other shown text is in content.ts.
+5. No form sends anything, and no button pretends to buy.
+6. Keep it simple. Add a library or a file only when the page needs it.
+
+# Working method
+- Check current Nuxt and Tailwind docs before using an API.
+- Finish only when lint, typecheck and build pass, and you have looked at the page
+  at 390px and 1280px. Report what you saw.
