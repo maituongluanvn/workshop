@@ -18,7 +18,7 @@ function closeOnEscape() {
 
   <header class="sticky top-0 z-10 border-b border-ink/10 bg-canvas" @keydown.esc="closeOnEscape">
     <div class="container-page flex h-16 items-center justify-between gap-6">
-      <a href="#" class="flex items-center gap-2 font-serif text-2xl text-brand">
+      <a href="/" class="flex items-center gap-2 font-serif text-2xl text-brand">
         <span class="size-4 -rotate-12 rounded-[3px] bg-brand" aria-hidden="true" />
         {{ brand.name }}
       </a>

@@ -17,7 +17,8 @@ One landing page that shows my AI projects. The look is in [DESIGN.md](DESIGN.md
 | Footer | Links and tagline |
 
 - Static site: Nuxt (Vue), Tailwind.
-- Projects are made-up data in one file.
+- The team chat assistant is real and has its own page at `/team-chat-assistant`. The
+  other projects are made-up data.
 - No database, sign in, payments, forms or Cloudflare setup.
 
 **Done when:** it looks right at 390px and 1280px, you approve it, and lint, typecheck
@@ -25,7 +26,7 @@ and build pass.
 
 ## Later
 
-A page per project, buying, sign in, admin and hosting. Planned when you ask.
+A page for each further project, buying, sign in, admin and hosting. Planned when you ask.
 
 ## Still open
 

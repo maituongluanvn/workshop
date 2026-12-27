@@ -13,9 +13,9 @@ const tilts = ['-rotate-3', 'rotate-2 sm:translate-y-8', '-rotate-1']
           {{ hero.before }}<span class="bg-linear-to-b from-transparent from-60% to-peach to-60%">{{ hero.highlight }}</span>
         </h1>
         <p class="mt-6 max-w-xl text-lg leading-relaxed text-ink-muted">{{ hero.text }}</p>
-        <a href="#projects" class="mt-8 inline-block rounded-button bg-brand px-[26px] py-[14px] text-white hover:bg-brand/90">
+        <NuxtLink :to="hero.href" class="mt-8 inline-block rounded-button bg-brand px-[26px] py-[14px] text-white hover:bg-brand/90">
           {{ hero.button }}
-        </a>
+        </NuxtLink>
       </div>
 
       <ul class="grid grid-cols-3 gap-3 sm:gap-5">
