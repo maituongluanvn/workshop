@@ -7,7 +7,7 @@ not add a diary.
 
 | Issue | State |
 | --- | --- |
-| #2 Cloudflare deploy | Merged (PR #12). Open until the owner steps are done |
+| #2 Cloudflare deploy | Live since 2026-12-28. GitHub Actions deploy is in an open PR |
 | #9 Assistant page | Merged (PR #13) |
 | #4 Ask button | Merged (PR #14). Open until the test email is sent |
 | #7 SEO | Not started. Final checks need the live site |
@@ -15,7 +15,7 @@ not add a diary.
 
 ## Owner to do
 
-- #2: the Cloudflare dashboard steps in README.
+- #2: add the two Actions secrets (README, Deploy) before merging that branch.
 - #4: send one test email from the button, and keep a private count of messages.
 
 ## Notes
