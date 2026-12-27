@@ -19,6 +19,7 @@ One landing page that shows my AI projects. The look is in [DESIGN.md](DESIGN.md
 - Static site: Nuxt (Vue), Tailwind.
 - The team chat assistant is real and has its own page at `/team-chat-assistant`. The
   other projects are made-up data.
+- Visitors ask about the assistant with an email link. No form sends anything.
 - No database, sign in, payments, forms or Cloudflare setup.
 
 **Done when:** it looks right at 390px and 1280px, you approve it, and lint, typecheck
