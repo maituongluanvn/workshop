@@ -19,11 +19,15 @@ pnpm deploy publishes the live site: run it only when the owner asks.
    images, quotes, badges or font files.
 3. This repository is public: never commit secrets, saved third-party pages or
    files that are for sale.
-4. Projects are made-up data in app/data/projects.ts. Other shown text is in content.ts.
+4. Shown text is in app/data/: projects in projects.ts, the rest in content.ts. Only a
+   project with its own page is real; the others are made-up examples.
 5. No form sends anything, and no button pretends to buy.
 6. Keep it simple. Add a library or a file only when the page needs it.
 
 # Working method
+- Read PROGRESS.md first. Do not re-read issues or files that it already answers.
+- After each task, update PROGRESS.md (current state only, under 40 lines, no private data).
+- Read only the files the task needs. Use subagents only when the owner asks.
 - Check current Nuxt and Tailwind docs before using an API.
 - Finish only when lint, typecheck and build pass, and you have looked at the page
   at 390px and 1280px. Report what you saw.

@@ -14,13 +14,22 @@ const covers: Record<Project['cover'], string> = { plum: 'bg-plum', rust: 'bg-ru
     </div>
 
     <div class="flex flex-1 flex-col p-6">
+      <p class="label mb-2">{{ project.href ? projectsSection.realTag : projectsSection.exampleTag }}</p>
       <h3 class="font-serif text-[22px]">{{ project.name }}</h3>
       <p class="mt-2 leading-relaxed text-ink-muted">{{ project.summary }}</p>
       <ul class="mt-4 flex flex-wrap gap-2" aria-label="Built with">
         <li v-for="item in project.tech" :key="item" class="rounded-full bg-cream px-3 py-1 text-sm">{{ item }}</li>
       </ul>
       <div class="mt-auto pt-6">
+        <NuxtLink
+          v-if="project.href"
+          :to="project.href"
+          class="block rounded-button border border-brand py-3 text-center text-brand hover:bg-tint"
+        >
+          {{ projectsSection.more }}
+        </NuxtLink>
         <button
+          v-else
           type="button"
           disabled
           class="w-full cursor-not-allowed rounded-button border border-ink/20 py-3 text-ink-muted"
@@ -30,7 +39,7 @@ const covers: Record<Project['cover'], string> = { plum: 'bg-plum', rust: 'bg-ru
       </div>
     </div>
 
-    <p class="flex items-stretch bg-tint">
+    <p v-if="project.price" class="flex items-stretch bg-tint">
       <span class="bg-brand px-5 py-4 text-2xl font-bold text-white">${{ project.price }}</span>
       <span class="self-center px-4 text-sm">{{ projectsSection.priceNote }}</span>
     </p>

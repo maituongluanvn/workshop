@@ -18,7 +18,7 @@ function closeOnEscape() {
 
   <header class="sticky top-0 z-10 border-b border-ink/10 bg-canvas" @keydown.esc="closeOnEscape">
     <div class="container-page flex h-16 items-center justify-between gap-6">
-      <a href="#" class="flex items-center gap-2 font-serif text-2xl text-brand">
+      <a href="/" class="flex items-center gap-2 font-serif text-2xl text-brand">
         <span class="size-4 -rotate-12 rounded-[3px] bg-brand" aria-hidden="true" />
         {{ brand.name }}
       </a>
@@ -27,6 +27,7 @@ function closeOnEscape() {
         <a v-for="item in nav" :key="item.href" :href="item.href" class="text-[15px] font-bold hover:text-brand">
           {{ item.label }}
         </a>
+        <AskButton outline />
       </nav>
 
       <button
@@ -51,6 +52,9 @@ function closeOnEscape() {
       >
         {{ item.label }}
       </a>
+      <div class="container-page py-3">
+        <AskButton outline />
+      </div>
     </nav>
   </header>
 </template>
