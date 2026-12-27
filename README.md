@@ -10,20 +10,17 @@ pnpm dev
 ## Deploy
 
 The site is static and runs on Cloudflare Workers static assets at
-`https://workshop.mailuan.app`. Workers Builds publishes every merge to `master`.
+`https://workshop.mailuan.app`. GitHub Actions (`.github/workflows/deploy.yml`) checks every
+pull request and publishes every push to `master`.
 
-Owner steps, once:
+Owner steps, once, before the first merge:
 
-1. In the Cloudflare dashboard, check that `mailuan.app` is listed and **Active**. If it
-   was bought somewhere else, add it and change the nameservers at the registrar first.
-2. In DNS, check that no record exists for `workshop`. Do not create one by hand: the
-   deploy creates it, with the certificate.
-3. After this setup is merged: in Workers & Pages, create an application from this
-   GitHub repository.
-   - Name: `workshop`
-   - Production branch: `master`
-   - Build command: `pnpm lint && pnpm typecheck && pnpm build`
-   - Deploy command: `pnpm exec wrangler deploy`
-   - Builds for other branches: off
+1. In the Cloudflare dashboard, create an API token from the **Edit Cloudflare Workers**
+   template. Limit it to your account and the `mailuan.app` zone.
+2. In the GitHub repository, under Settings > Secrets and variables > Actions, add:
+   - `CLOUDFLARE_API_TOKEN`: the token from step 1
+   - `CLOUDFLARE_ACCOUNT_ID`: your account ID (`pnpm exec wrangler whoami` shows it)
 
-`pnpm deploy` builds and publishes from your own computer.
+Do not also connect the repository to Cloudflare Workers Builds, or each merge deploys twice.
+
+`pnpm run deploy` builds and publishes from your own computer.
