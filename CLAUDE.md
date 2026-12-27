@@ -18,7 +18,8 @@ pnpm install, then pnpm dev | lint | typecheck | build (static files in .output/
    images, quotes, badges or font files.
 3. This repository is public: never commit secrets, saved third-party pages or
    files that are for sale.
-4. Projects are made-up data in app/data/projects.ts. Other shown text is in content.ts.
+4. Shown text is in app/data/: projects in projects.ts, the rest in content.ts. Only a
+   project with its own page is real; the others are made-up examples.
 5. No form sends anything, and no button pretends to buy.
 6. Keep it simple. Add a library or a file only when the page needs it.
 
