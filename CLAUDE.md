@@ -23,6 +23,9 @@ pnpm install, then pnpm dev | lint | typecheck | build (static files in .output/
 6. Keep it simple. Add a library or a file only when the page needs it.
 
 # Working method
+- Read PROGRESS.md first. Do not re-read issues or files that it already answers.
+- After each task, update PROGRESS.md (current state only, under 40 lines, no private data).
+- Read only the files the task needs. Use subagents only when the owner asks.
 - Check current Nuxt and Tailwind docs before using an API.
 - Finish only when lint, typecheck and build pass, and you have looked at the page
   at 390px and 1280px. Report what you saw.
